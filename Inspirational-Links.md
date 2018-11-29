@@ -11,6 +11,9 @@
 - Cool open source extension for chrome.
 
 
+#### Util links:
+– https://developer.chrome.com/extensions/manifest/incognito
+
 #### Others similar projects:
 - https://github.com/pkarthikr/Webby-Tracker
 - https://github.com/chiunhau/TimeFlow
