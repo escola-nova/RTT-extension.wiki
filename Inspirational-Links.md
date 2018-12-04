@@ -10,6 +10,9 @@
 #### Toggl-button repo - [link](https://github.com/toggl/toggl-button):
 - Cool open source extension for chrome.
 
+#### Chrome-option repo - [link](https://github.com/fent/chrome-options):
+- Options generator for extentions.
+
 
 #### Util links:
 - https://developer.chrome.com/extensions/manifest/incognito
