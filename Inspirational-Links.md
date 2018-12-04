@@ -12,7 +12,7 @@
 
 
 #### Util links:
-– https://developer.chrome.com/extensions/manifest/incognito
+- https://developer.chrome.com/extensions/manifest/incognito
 - https://developer.chrome.com/extensions/getstarted
 - https://medium.com/javascript-in-plain-english/https-medium-com-javascript-in-plain-english-how-to-build-a-simple-chrome-extension-in-vanilla-javascript-e52b2994aeeb
 - https://checklyhq.com/blog/2018/08/creating-a-chrome-extension-in-2018-the-good-the-bad-and-the-meh/
