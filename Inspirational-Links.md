@@ -25,3 +25,4 @@
 - https://github.com/chiunhau/TimeFlow
 - https://github.com/the-hobbes/website_time_tracker
 - https://github.com/srikarg/Trackr
+- https://github.com/salsita/chrome-extension-skeleton
