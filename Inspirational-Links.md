@@ -19,6 +19,7 @@
 - https://developer.chrome.com/apps/commands (add shortcuts to stop)
 - https://medium.com/javascript-in-plain-english/https-medium-com-javascript-in-plain-english-how-to-build-a-simple-chrome-extension-in-vanilla-javascript-e52b2994aeeb (vanilla js tutorial)
 - https://checklyhq.com/blog/2018/08/creating-a-chrome-extension-in-2018-the-good-the-bad-and-the-meh/ (best practices)
+- https://developer.chrome.com/extensions/xhr
 
 #### Others similar projects:
 - https://github.com/pkarthikr/Webby-Tracker
